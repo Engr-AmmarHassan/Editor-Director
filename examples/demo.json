@@ -1,0 +1,7 @@
+{"theme":"ember","size":[1280,720],"brand":"Nova","bpm":100,"scenes":[
+{"type":"logo","text":"Nova","dur":2.2},
+{"type":"prompt","greeting":"Good morning, Sam","text":"Build me a finance dashboard","dur":3.6},
+{"type":"process","text":"Analyzing","dur":1.6},
+{"type":"stats","items":[{"value":248,"prefix":"+","suffix":"%","label":"Growth"},{"value":99,"suffix":"%","label":"Accuracy"},{"value":12,"suffix":"x","label":"Faster"}],"dur":2.6},
+{"type":"words","words":["MAKE","IT","MOVE."],"dur":1.5},
+{"type":"end","text":"Build with Nova","sub":"Start today","dur":2.2}]}
