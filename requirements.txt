@@ -1,0 +1,8 @@
+numpy
+playwright
+pillow
+librosa
+soundfile
+scipy
+opencv-python-headless
+faster-whisper
