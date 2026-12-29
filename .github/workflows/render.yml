@@ -1,1 +1,12 @@
-
+name: render
+on: [push, pull_request]
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: pip install numpy playwright && playwright install --with-deps chromium
+      - run: python scripts/render.py examples/demo.json out.mp4
