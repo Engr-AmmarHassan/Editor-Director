@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🎬 Universal Editing Director
+# 🎬 Editing Director
 
 **Give your AI agent a topic or a voice note. Get back an edited video.**
 
