@@ -1,0 +1,50 @@
+{
+  "name": "editor-director-skill",
+  "description": "Merged video editing & 3D motion-graphics skill: 3 core cross-platform themes + 32 curated style shortcuts from ryansimmpson/reels-edit.",
+  "total_styles": 35,
+  "categories": {
+    "core": ["reel", "ember", "paper"],
+    "on_camera_vertical": [
+      "split-screen-whiteboard",
+      "black-stage-pop-out",
+      "numbered-list-overlay",
+      "gradient-backdrop-explainer",
+      "giant-text-behind-head",
+      "stacked-word-captions",
+      "video-on-top-reaction",
+      "dark-spotlight-text",
+      "glass-ui-graphics",
+      "big-word-app-cards",
+      "scrapbook-collage",
+      "glowing-keywords",
+      "chrome-serif-text",
+      "paper-pop-out",
+      "demo-board-shorts",
+      "long-video-to-reels"
+    ],
+    "podcast": ["podcast-clip-styles"],
+    "faceless": [
+      "dreamy-landscape-explainer",
+      "museum-poster-reel",
+      "paper-cutout-explainer",
+      "clean-grey-explainer",
+      "product-launch-promo",
+      "feature-news-reel",
+      "faceless-broll-reel",
+      "narrated-motion-graphics",
+      "saas-product-demo"
+    ],
+    "youtube_wide": [
+      "youtube-split-captions",
+      "youtube-hook-intro",
+      "flower-collage-intro",
+      "youtube-full-edit",
+      "youtube-broll-edit",
+      "youtube-simple-cuts"
+    ]
+  },
+  "sources": [
+    "https://github.com/Engr-AmmarHassan/Editor-Director-Skill",
+    "https://github.com/ryansimmpson/reels-edit"
+  ]
+}
