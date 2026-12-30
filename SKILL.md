@@ -11,6 +11,8 @@ Read only the files the job needs. Run `--help` on a script before first use.
 | Job | Read | Run |
 |---|---|---|
 | **One-shot Pro 3D Reel / Short (DEFAULT for reels/shorts/ads)** | `references/one-shot-reel.md`, `references/public-assets.md` | `scripts/pro_audio_mix.py`, `scripts/pro_reel_compositor.py` |
+| **3-Hook scripting, blueprints, 10 Reel styles & anti-slop AI video rules** | `references/creative-direction-suite.md` | blueprint + prompt/edit workflow |
+| **3D explainer archetypes, kinetic type, seamless transitions & SFX cue matrix** | `references/3d-explainer-templates.md` | `scripts/pro_reel_compositor.py`, `scripts/render.py` |
 | Motion graphics from topic/voice | `references/styles.md`, `references/one-shot-reel.md` | `scripts/render.py` |
 | Public/free 3D, SFX, motion & font assets | `references/public-assets.md` | download verified CC0/free assets |
 | Cut silences, vertical, loudness | `references/craft/editing-foundations.md` | `scripts/footage.py` |
@@ -33,6 +35,7 @@ When a user asks for a **Reel, Short, vertical ad, tech explainer, or voiceover 
 3. **True stereo layered SFX + driving bed (`-14 LUFS` / `-1.5 dBTP`):** Use equal-power stereo panning whooshes, reverse suction swells leading into cuts, sub-bass impacts, glitch bursts on alert/error stamps, camera-click latches on badges, rising power-up sweeps across before/after wipes, and a sidechain-ducked 120 BPM synth bed (see `scripts/pro_audio_mix.py`).
 4. **Pro-edit motion polish:** Smooth Ken Burns dolly/zoom, beat-reactive subtle zoom breathing, directional whip-zoom blur transitions, RGB chromatic aberration glitch hits on tension beats, glossy diagonal sheen sweeps on glassmorphic cards, animated vector icons (never tofu-prone Unicode glyphs like `✕` — draw crisp vector `X` / checkmarks), and real before/after visual comparisons when discussing upgrades (e.g., blurry `720p` vs sharp `1080p` split wipe).
 5. **Universal IG Reels & YT Shorts safe zone (`1080×1920`):** Keep captions at `cy ≈ 1405` (`465+ px` clear of the bottom UI), compact width (`<= 800 px`, clear of the right-side action button rail `x >= 930`), and top progress/chapter chrome at `y >= 118` (clear of the top header). Always inspect a QA contact sheet with translucent UI danger-zone guides before delivering.
+6. **Creative direction & anti-slop discipline:** For ideation/blueprints, 3-hook scripting, 10 modular Reel styles, one-sentence quick clips, and Start-Frame-Only / flare-masked AI video transitions (zero morph snaps or ghostly double-exposures), follow `references/creative-direction-suite.md` and `references/3d-explainer-templates.md`.
 
 ## Motion graphics (JSON storyboard engine)
 You write a storyboard (JSON). `scripts/render.py` turns it into an MP4 with SFX. Use `scripts/pro_reel_compositor.py` for photorealistic 3D CGI plate compositing.
